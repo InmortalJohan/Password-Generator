@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h3>Password Generator</h3>
+        <div class="password" id="generated">
+            <h2 class="display" data-passwordDisplay>Password</h2>
+            <button class="copy" data-copy><img src="/images/copy-icon.svg" alt="copy"></button>
+        </div>
+        <div class="wrapper">
+            <div class="item" id="flexbox">
+                <div class="slider-container">
+                    <p>Character Length</p>
+                    <div class="value-container">
+                        <label for="myRange" data-lengthNumber>0</label>
+                    </div>
+                    <input type="range" min="5" max="25" value="12" steps="1" class="slider" id="myRange" data-lengthSlider>
+                </div>
+                </div>
+            <div class="checkbox-list">
+                <span><input type="checkbox" id="upper">
+                    <label for="upper">Include Uppercase Letters</label>
+                </span>
+                <span><input type="checkbox" id="lower">
+                    <label for="lower">Include Lowercase Letters</label>
+                </span>
+                <span><input type="checkbox" id="number">
+                    <label for="number">Include Numbers</label>
+                </span>
+                <span><input type="checkbox" id="symbols">
+                    <label for="symbols">Include Symbols</label>
+                </span>
+            </div>
+            <div class="strength-box">
+                <div class="strength">
+                strength
+                </div>
+                <div class="row">
+                <p class="meter">Weak</p>
+                <div class="stapel" id="weak"></div>
+                <div class="stapel" id="medium"></div>
+                <div class="stapel" id="strong"></div>
+                <div class="stapel" id="veryStrong"></div>
+                </div>
+            </div>
+            <div class="generate">
+                <button class="generateBtn">Generate</button>
+            </div>
+            </div>
+    </div>
+        <div class="logo" id="logo">
+            <img src="/images/techover-logo.png" alt="Logo">
+        </div>
+    </div>
+ <script src="index.js"></script>   
+</body>
+</html>
